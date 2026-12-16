@@ -1,0 +1,7 @@
+{
+  "schema": "RoundTablePolicyPin/1",
+  "policy_id": "roundtable-unified",
+  "version": 1,
+  "policy_sha256": "c198ac970190a058d28d0b240e987608bb6316296d81b172005712d370b8a91a",
+  "pin_status": "LOCAL_FIXTURE_PIN_NOT_OWNER_SIGNED"
+}

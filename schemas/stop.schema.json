@@ -1,0 +1,8 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"RoundTableStopRecord/1",
+ "type":"object",
+ "required":["active","generation"],
+ "properties":{"active":{"type":"boolean"},"generation":{"type":"integer","minimum":0}},
+ "additionalProperties":false
+}

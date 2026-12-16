@@ -1,0 +1,22 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"RoundTablePolicyDecision/1",
+ "type":"object",
+ "required":["schema","created_at","policy_id","policy_version","policy_sha256","evidence","verdict_inputs","decision","reasons","stop","approval_chain","execution","decision_sha256"],
+ "properties":{
+  "schema":{"const":"RoundTablePolicyDecision/1"},
+  "created_at":{"type":"string","format":"date-time"},
+  "policy_id":{"type":"string"},
+  "policy_version":{"type":"integer"},
+  "policy_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+  "evidence":{"type":"object"},
+  "verdict_inputs":{"type":"array","items":{"enum":["ALLOW","MODIFY","BLOCK"]}},
+  "decision":{"enum":["ALLOW","MODIFY","BLOCK"]},
+  "reasons":{"type":"array","items":{"type":"string"}},
+  "stop":{"type":"object","required":["active","matches","external_clear_attestation"]},
+  "approval_chain":{"type":"object"},
+  "execution":{"type":"object","properties":{"permitted":{"const":false},"release_authorized":{"const":false},"release_executed":{"const":false}}},
+  "decision_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}
+ },
+ "additionalProperties":false
+}

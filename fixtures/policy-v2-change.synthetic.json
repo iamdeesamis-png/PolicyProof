@@ -1,0 +1,46 @@
+{
+  "api_version": "1.0",
+  "approval_policy": {
+    "allow_self_asserted": false,
+    "evidence_bound": true,
+    "require_distinct_actors": true,
+    "sequence": [
+      "muse_checkpoint",
+      "david_approval",
+      "execution_authorization"
+    ]
+  },
+  "change_note": "Synthetic version bump for change detection test.",
+  "created_at": "2026-12-16T00:05:00Z",
+  "grants": [],
+  "policy_id": "roundtable-unified",
+  "policy_sha256": "1c72535e8e269e0f075f8768bff74d7fb74da9d86e7a635cfaacfbda4c767811",
+  "previous_policy_sha256": "c198ac970190a058d28d0b240e987608bb6316296d81b172005712d370b8a91a",
+  "rules": {
+    "approval_sequence": [
+      "muse_checkpoint",
+      "david_approval",
+      "execution_authorization"
+    ],
+    "conflict_resolution": "MOST_RESTRICTIVE",
+    "default": "DENY",
+    "evidence_bound": true,
+    "plugin_execution": "DISABLED",
+    "verdict_precedence": [
+      "BLOCK",
+      "MODIFY",
+      "ALLOW"
+    ]
+  },
+  "schema": "RoundTablePolicyDocument/1",
+  "stop_registry": {
+    "global": {
+      "active": false,
+      "generation": 0
+    },
+    "modules": {},
+    "plugins": {}
+  },
+  "trust_revocations": [],
+  "version": 2
+}

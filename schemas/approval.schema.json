@@ -1,0 +1,19 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"RoundTableApprovalReceipt/1",
+ "type":"object",
+ "required":["schema","role","actor_id","evidence","policy_sha256","previous_receipt_sha256","nonce","issued_at","expires_at","signature"],
+ "properties":{
+  "schema":{"const":"RoundTableApprovalReceipt/1"},
+  "role":{"enum":["muse_checkpoint","david_approval","execution_authorization"]},
+  "actor_id":{"type":"string"},
+  "evidence":{"type":"object","required":["roundtable_envelope_sha256","roundtable_decision_sha256","plugin_evidence_sha256","plugin_decision_sha256"]},
+  "policy_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+  "previous_receipt_sha256":{"type":["string","null"]},
+  "nonce":{"type":"string","minLength":12},
+  "issued_at":{"type":"string","format":"date-time"},
+  "expires_at":{"type":"string","format":"date-time"},
+  "signature":{"type":"object"}
+ },
+ "additionalProperties":false
+}

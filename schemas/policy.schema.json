@@ -1,0 +1,22 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"RoundTablePolicyDocument/1",
+ "type":"object",
+ "required":["schema","policy_id","version","api_version","created_at","previous_policy_sha256","rules","grants","trust_revocations","stop_registry","approval_policy","change_note","policy_sha256"],
+ "properties":{
+  "schema":{"const":"RoundTablePolicyDocument/1"},
+  "policy_id":{"type":"string","pattern":"^[a-z][a-z0-9-]{2,63}$"},
+  "version":{"type":"integer","minimum":1},
+  "api_version":{"type":"string"},
+  "created_at":{"type":"string","format":"date-time"},
+  "previous_policy_sha256":{"type":["string","null"]},
+  "rules":{"type":"object","required":["default","conflict_resolution","verdict_precedence","approval_sequence","evidence_bound","plugin_execution"],"properties":{"default":{"const":"DENY"},"conflict_resolution":{"const":"MOST_RESTRICTIVE"},"verdict_precedence":{"const":["BLOCK","MODIFY","ALLOW"]},"approval_sequence":{"const":["muse_checkpoint","david_approval","execution_authorization"]},"evidence_bound":{"const":true},"plugin_execution":{"const":"DISABLED"}}},
+  "grants":{"type":"array","items":{"$ref":"grant.schema.json"}},
+  "trust_revocations":{"type":"array","items":{"type":"object","required":["plugin_id","plugin_manifest_sha256","reason","revoked_at"]}},
+  "stop_registry":{"type":"object","required":["global","modules","plugins"]},
+  "approval_policy":{"type":"object","required":["sequence","require_distinct_actors","evidence_bound","allow_self_asserted"]},
+  "change_note":{"type":"string"},
+  "policy_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}
+ },
+ "additionalProperties":false
+}

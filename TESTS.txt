@@ -1,0 +1,47 @@
+test_approval_actor_cannot_self_assert_role (test_policyproof.PolicyProofTests.test_approval_actor_cannot_self_assert_role) ... ok
+test_approval_evidence_substitution_rejected (test_policyproof.PolicyProofTests.test_approval_evidence_substitution_rejected) ... ok
+test_cli_live_evaluation_and_audit (test_policyproof.PolicyProofTests.test_cli_live_evaluation_and_audit) ... ok
+test_conflicting_verdicts_block_wins (test_policyproof.PolicyProofTests.test_conflicting_verdicts_block_wins) ... ok
+test_conflicting_verdicts_modify_wins_over_allow (test_policyproof.PolicyProofTests.test_conflicting_verdicts_modify_wins_over_allow) ... ok
+test_duplicate_approval_nonce_rejected (test_policyproof.PolicyProofTests.test_duplicate_approval_nonce_rejected) ... ok
+test_duplicate_policy_version_replay_detected (test_policyproof.PolicyProofTests.test_duplicate_policy_version_replay_detected) ... ok
+test_expired_approval_receipt_rejected (test_policyproof.PolicyProofTests.test_expired_approval_receipt_rejected) ... ok
+test_expired_grant_rejected (test_policyproof.PolicyProofTests.test_expired_grant_rejected) ... ok
+test_forged_approval_signature_rejected (test_policyproof.PolicyProofTests.test_forged_approval_signature_rejected) ... ok
+test_global_stop_overrides_allows (test_policyproof.PolicyProofTests.test_global_stop_overrides_allows) ... ok
+test_grant_manifest_substitution_rejected (test_policyproof.PolicyProofTests.test_grant_manifest_substitution_rejected) ... ok
+test_grant_revocation_invalidates_active_grant (test_policyproof.PolicyProofTests.test_grant_revocation_invalidates_active_grant) ... ok
+test_grant_scope_required (test_policyproof.PolicyProofTests.test_grant_scope_required) ... ok
+test_invalid_verdict_fail_closed (test_policyproof.PolicyProofTests.test_invalid_verdict_fail_closed) ... ok
+test_live_evidence_digest_binding_is_required (test_policyproof.PolicyProofTests.test_live_evidence_digest_binding_is_required) ... ok
+test_live_policy_verdict_block_approvals_missing (test_policyproof.PolicyProofTests.test_live_policy_verdict_block_approvals_missing) ... ok
+test_live_roundtable_and_pluginproof_integrity_read_only (test_policyproof.PolicyProofTests.test_live_roundtable_and_pluginproof_integrity_read_only) ... ok
+test_module_stop_overrides_allows (test_policyproof.PolicyProofTests.test_module_stop_overrides_allows) ... ok
+test_out_of_order_approval_rejected (test_policyproof.PolicyProofTests.test_out_of_order_approval_rejected) ... ok
+test_per_module_stop_blocks_synthetic_allow_policy (test_policyproof.PolicyProofTests.test_per_module_stop_blocks_synthetic_allow_policy) ... ok
+test_per_plugin_stop_blocks_synthetic_allow_policy (test_policyproof.PolicyProofTests.test_per_plugin_stop_blocks_synthetic_allow_policy) ... ok
+test_pin_identity_version_mismatch_rejected (test_policyproof.PolicyProofTests.test_pin_identity_version_mismatch_rejected) ... ok
+test_pinned_policy_mismatch_blocks (test_policyproof.PolicyProofTests.test_pinned_policy_mismatch_blocks) ... ok
+test_plugin_stop_overrides_allows (test_policyproof.PolicyProofTests.test_plugin_stop_overrides_allows) ... ok
+test_policy_audit_duplicate_event_rejected (test_policyproof.PolicyProofTests.test_policy_audit_duplicate_event_rejected) ... ok
+test_policy_audit_redacts_and_detects_tamper (test_policyproof.PolicyProofTests.test_policy_audit_redacts_and_detects_tamper) ... ok
+test_policy_decision_digest_and_execution_invariant (test_policyproof.PolicyProofTests.test_policy_decision_digest_and_execution_invariant) ... ok
+test_policy_fuzz_tamper_fail_closed (test_policyproof.PolicyProofTests.test_policy_fuzz_tamper_fail_closed) ... ok
+test_policy_history_tamper_detected (test_policyproof.PolicyProofTests.test_policy_history_tamper_detected) ... ok
+test_policy_requires_grants_for_every_plugin (test_policyproof.PolicyProofTests.test_policy_requires_grants_for_every_plugin) ... ok
+test_policy_rollback_detected (test_policyproof.PolicyProofTests.test_policy_rollback_detected) ... ok
+test_policy_schema_digest_pin_and_history (test_policyproof.PolicyProofTests.test_policy_schema_digest_pin_and_history) ... ok
+test_policy_tamper_detected (test_policyproof.PolicyProofTests.test_policy_tamper_detected) ... ok
+test_policy_version_change_diff_and_parent (test_policyproof.PolicyProofTests.test_policy_version_change_diff_and_parent) ... ok
+test_revocation_list_tamper_detected (test_policyproof.PolicyProofTests.test_revocation_list_tamper_detected) ... ok
+test_revoked_plugin_trust_blocks (test_policyproof.PolicyProofTests.test_revoked_plugin_trust_blocks) ... ok
+test_stop_blocks_synthetic_all_allow_evaluation (test_policyproof.PolicyProofTests.test_stop_blocks_synthetic_all_allow_evaluation) ... ok
+test_stop_registry_malformed_fails_closed (test_policyproof.PolicyProofTests.test_stop_registry_malformed_fails_closed) ... ok
+test_synthetic_all_allow_evaluation_still_never_executes (test_policyproof.PolicyProofTests.test_synthetic_all_allow_evaluation_still_never_executes) ... ok
+test_trust_revocation_blocks_policy_evaluation (test_policyproof.PolicyProofTests.test_trust_revocation_blocks_policy_evaluation) ... ok
+test_valid_synthetic_approval_chain_ordered_and_bound (test_policyproof.PolicyProofTests.test_valid_synthetic_approval_chain_ordered_and_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.338s
+
+OK

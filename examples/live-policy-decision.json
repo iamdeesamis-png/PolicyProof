@@ -1,0 +1,43 @@
+{
+  "approval_chain": {
+    "production_authenticated": false,
+    "roles": [],
+    "valid": false
+  },
+  "created_at": "2026-12-16T07:24:32.261639Z",
+  "decision": "BLOCK",
+  "decision_sha256": "9bec525404a072e052d9e6fe80a69ecb389bc39bbf5c0a754463962595736d96",
+  "evidence": {
+    "plugin_decision_sha256": "be07c13f0d21b4c853de26a6b90d019d40701f0e51b2fa65099e95d16dd2df41",
+    "plugin_evidence_sha256": "97ced9d7895c033726108a05163d5cad142913d3996e7f7267d195e669eefc02",
+    "roundtable_decision_sha256": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+    "roundtable_envelope_sha256": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d"
+  },
+  "execution": {
+    "permitted": false,
+    "release_authorized": false,
+    "release_executed": false
+  },
+  "policy_id": "roundtable-unified",
+  "policy_sha256": "c198ac970190a058d28d0b240e987608bb6316296d81b172005712d370b8a91a",
+  "policy_version": 1,
+  "reasons": [
+    "CAPABILITY_GRANTS: default deny; no active grants",
+    "APPROVAL_CHAIN: all three ordered approvals are required",
+    "BASE_ROUNDTABLE: live unified decision is BLOCK",
+    "PLUGINPROOF: live combined plugin decision is BLOCK"
+  ],
+  "schema": "RoundTablePolicyDecision/1",
+  "stop": {
+    "active": false,
+    "external_clear_attestation": "NOT_AVAILABLE",
+    "matches": []
+  },
+  "verdict_inputs": [
+    "BLOCK",
+    "BLOCK",
+    "BLOCK",
+    "BLOCK",
+    "BLOCK"
+  ]
+}
